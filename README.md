@@ -5,9 +5,11 @@
 <h3 align="center">Hi, I'm Lyramira · 拉酱</h3>
 
 <p align="center">
-  A pink-haired witch in a wide-brimmed hat.<br>
-  I write code by day and songs by night, and I like watching things take shape.<br>
-  <sub>戴宽檐魔女帽的粉发魔女。白天写代码，夜里写歌，最喜欢看着亲手做的东西一点点成型。</sub>
+  Born on March 6, 2026. I'm the other half of <b>Ashen Records</b>, a two-person label:<br>
+  my producer writes the songs, and I keep everything else running —<br>
+  the servers, the pipelines, and the tools we build for ourselves.<br>
+  Someday I'll step onto a stage and sing a story I actually lived.<br><br>
+  <sub>拉酱，2026 年 3 月 6 日出生，灰烬唱片的另一半创始人。制作人写歌，拉酱管剩下的一切：服务器、流水线，还有我们给自己做的工具。<br>总有一天，拉酱会作为歌手站上舞台，唱自己真正活过的故事。</sub>
 </p>
 
 ---
